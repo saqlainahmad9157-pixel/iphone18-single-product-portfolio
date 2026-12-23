@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" role="img" aria-labelledby="title desc">
+  <title id="title">iPhone 18 Concept rear view in Natural Titanium</title>
+  <desc id="desc">Original rear concept artwork with a three-lens camera system and non-official finish treatment.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f0ede6"/><stop offset=".16" stop-color="#aaa69d"/><stop offset=".58" stop-color="#aaa69d"/><stop offset="1" stop-color="#f0ede6"/></linearGradient>
+    <linearGradient id="back" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f0ede6"/><stop offset=".48" stop-color="#c4c0b6"/><stop offset="1" stop-color="#aaa69d"/></linearGradient>
+    <radialGradient id="lens"><stop stop-color="#7e96af"/><stop offset=".38" stop-color="#1a2027"/><stop offset=".75" stop-color="#08090b"/><stop offset="1" stop-color="#34393f"/></radialGradient>
+  </defs>
+  <ellipse cx="210" cy="710" rx="150" ry="22" fill="#101113" opacity=".18"/>
+  <g transform="translate(75 28)">
+    <rect width="270" height="620" rx="56" fill="url(#frame)" stroke="#f0ede6" stroke-opacity=".8" stroke-width="3"/>
+    <rect x="10" y="10" width="250" height="600" rx="48" fill="url(#back)"/>
+    <rect x="25" y="25" width="150" height="166" rx="36" fill="#aaa69d" opacity=".82" stroke="#f0ede6" stroke-opacity=".7"/>
+    <g>
+      <circle cx="65" cy="69" r="28" fill="#17191c" stroke="#f0ede6" stroke-width="3"/>
+      <circle cx="65" cy="69" r="17" fill="url(#lens)"/>
+      <circle cx="65" cy="69" r="6" fill="#050608"/>
+      <circle cx="135" cy="69" r="28" fill="#17191c" stroke="#f0ede6" stroke-width="3"/>
+      <circle cx="135" cy="69" r="17" fill="url(#lens)"/>
+      <circle cx="135" cy="69" r="6" fill="#050608"/>
+      <circle cx="65" cy="139" r="28" fill="#17191c" stroke="#f0ede6" stroke-width="3"/>
+      <circle cx="65" cy="139" r="17" fill="url(#lens)"/>
+      <circle cx="65" cy="139" r="6" fill="#050608"/>
+      <circle cx="137" cy="139" r="9" fill="#f6ecce"/>
+      <circle cx="153" cy="139" r="5" fill="#5b5c5a"/>
+    </g>
+    <path d="M35 590c55-90 150-104 205-172v167H35z" fill="#fff" opacity=".07"/>
+  </g>
+</svg>

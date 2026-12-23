@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 760" role="img" aria-labelledby="title desc">
+  <title id="title">iPhone 18 Concept in Arctic Silver</title>
+  <desc id="desc">Original studio illustration showing the front and polished camera back of the Arctic Silver concept finish.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#c1c8ce"/><stop offset=".52" stop-color="#747b82"/><stop offset=".8" stop-color="#e4e8eb"/><stop offset="1" stop-color="#91999f"/></linearGradient>
+    <linearGradient id="back" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e0e4e6"/><stop offset=".54" stop-color="#b3bbc1"/><stop offset="1" stop-color="#f0f1f1"/></linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#526272"/><stop offset=".48" stop-color="#10151c"/><stop offset="1" stop-color="#8b8b83"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#dce4e8" stop-opacity=".48"/><stop offset="1" stop-color="#111216" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-35%" y="-25%" width="180%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="18"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <ellipse cx="474" cy="405" rx="390" ry="330" fill="url(#halo)"/>
+  <g filter="url(#shadow)" transform="translate(535 150) rotate(9 120 260)">
+    <rect width="240" height="500" rx="43" fill="url(#frame)" stroke="#fff" stroke-opacity=".9" stroke-width="2"/>
+    <rect x="10" y="10" width="220" height="480" rx="35" fill="url(#back)"/>
+    <path d="M22 30h196v440H22z" fill="#e2e5e6" opacity=".48"/>
+    <path d="M22 345c60-48 131-74 196-66v191H22z" fill="#fff" opacity=".32"/>
+    <rect x="24" y="26" width="132" height="142" rx="29" fill="#c6ccd0" stroke="#fff" stroke-opacity=".76"/>
+    <circle cx="64" cy="67" r="26" fill="#25292e" stroke="#f4f4f3" stroke-width="3"/><circle cx="64" cy="67" r="16" fill="#536679"/><circle cx="64" cy="67" r="7" fill="#080a0e"/>
+    <circle cx="116" cy="67" r="26" fill="#25292e" stroke="#f4f4f3" stroke-width="3"/><circle cx="116" cy="67" r="16" fill="#536679"/><circle cx="116" cy="67" r="7" fill="#080a0e"/>
+    <circle cx="64" cy="121" r="26" fill="#25292e" stroke="#f4f4f3" stroke-width="3"/><circle cx="64" cy="121" r="16" fill="#536679"/><circle cx="64" cy="121" r="7" fill="#080a0e"/>
+    <circle cx="117" cy="121" r="8" fill="#fff7df"/><circle cx="148" cy="121" r="6" fill="#737b82"/>
+    <path d="M23 194v236" stroke="#fff" stroke-opacity=".64" stroke-width="2"/>
+  </g>
+  <g filter="url(#shadow)" transform="translate(240 88) rotate(-8 130 285)">
+    <rect width="260" height="570" rx="48" fill="url(#frame)" stroke="#fff" stroke-opacity=".95" stroke-width="2"/>
+    <rect x="9" y="9" width="242" height="552" rx="40" fill="#090a0d"/>
+    <rect x="15" y="15" width="230" height="540" rx="36" fill="url(#screen)"/>
+    <ellipse cx="150" cy="274" rx="128" ry="202" fill="#92a8b7" opacity=".45"/>
+    <ellipse cx="105" cy="270" rx="106" ry="158" fill="#e2d4b8" opacity=".24"/>
+    <path d="M22 410c75-83 128-106 222-179v310H22z" fill="#f3f5f5" opacity=".19"/>
+    <rect x="87" y="22" width="86" height="23" rx="12" fill="#050608"/>
+    <text x="130" y="302" text-anchor="middle" fill="#f8f7f3" font-family="Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-5">18</text>
+    <text x="130" y="330" text-anchor="middle" fill="#e4dfd1" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">A NEW PERSPECTIVE</text>
+    <path d="M6 120h3v68H6M251 160h4v60h-4" fill="#f8f9fa"/>
+    <path d="M24 33c14-13 22-13 45-15" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  </g>
+</svg>

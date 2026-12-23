@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 760" role="img" aria-labelledby="title desc">
+  <title id="title">iPhone 18 Concept in Natural Titanium</title>
+  <desc id="desc">Original studio illustration showing the front and brushed camera back of the Natural Titanium concept finish.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f0eee8"/><stop offset=".18" stop-color="#bdb8ae"/><stop offset=".5" stop-color="#79766f"/><stop offset=".8" stop-color="#d5d0c6"/><stop offset="1" stop-color="#858179"/></linearGradient>
+    <linearGradient id="back" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#d7d2c8"/><stop offset=".55" stop-color="#9d998f"/><stop offset="1" stop-color="#c5c0b6"/></linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#4c5360"/><stop offset=".5" stop-color="#12151c"/><stop offset="1" stop-color="#7a6a57"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#c7c0b1" stop-opacity=".5"/><stop offset="1" stop-color="#111216" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-35%" y="-25%" width="180%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="18"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <ellipse cx="474" cy="405" rx="390" ry="330" fill="url(#halo)"/>
+  <g filter="url(#shadow)" transform="translate(535 150) rotate(9 120 260)">
+    <rect width="240" height="500" rx="43" fill="url(#frame)" stroke="#eeeae1" stroke-opacity=".8" stroke-width="2"/>
+    <rect x="10" y="10" width="220" height="480" rx="35" fill="url(#back)"/>
+    <path d="M22 30h196v440H22z" fill="#b5b0a5" opacity=".55"/>
+    <path d="M22 210c60-35 132-45 196-20v275H22z" fill="#e0dbd1" opacity=".28"/>
+    <rect x="24" y="26" width="132" height="142" rx="29" fill="#aaa59b" stroke="#f4f0e8" stroke-opacity=".48"/>
+    <circle cx="64" cy="67" r="26" fill="#25272b" stroke="#dedbd3" stroke-width="3"/><circle cx="64" cy="67" r="16" fill="#526173"/><circle cx="64" cy="67" r="7" fill="#090b0f"/>
+    <circle cx="116" cy="67" r="26" fill="#25272b" stroke="#dedbd3" stroke-width="3"/><circle cx="116" cy="67" r="16" fill="#526173"/><circle cx="116" cy="67" r="7" fill="#090b0f"/>
+    <circle cx="64" cy="121" r="26" fill="#25272b" stroke="#dedbd3" stroke-width="3"/><circle cx="64" cy="121" r="16" fill="#526173"/><circle cx="64" cy="121" r="7" fill="#090b0f"/>
+    <circle cx="117" cy="121" r="8" fill="#fff5da"/><circle cx="148" cy="121" r="6" fill="#5b5c5b"/>
+    <path d="M23 194v236" stroke="#fff" stroke-opacity=".33" stroke-width="2"/>
+  </g>
+  <g filter="url(#shadow)" transform="translate(240 88) rotate(-8 130 285)">
+    <rect width="260" height="570" rx="48" fill="url(#frame)" stroke="#f2efe9" stroke-opacity=".85" stroke-width="2"/>
+    <rect x="9" y="9" width="242" height="552" rx="40" fill="#0b0c0f"/>
+    <rect x="15" y="15" width="230" height="540" rx="36" fill="url(#screen)"/>
+    <ellipse cx="150" cy="274" rx="128" ry="202" fill="#87919e" opacity=".45"/>
+    <ellipse cx="105" cy="270" rx="106" ry="158" fill="#c6b28d" opacity=".27"/>
+    <path d="M22 410c75-83 128-106 222-179v310H22z" fill="#e9e5dc" opacity=".14"/>
+    <rect x="87" y="22" width="86" height="23" rx="12" fill="#050608"/>
+    <text x="130" y="302" text-anchor="middle" fill="#f3f0e9" font-family="Arial,sans-serif" font-size="66" font-weight="700" letter-spacing="-5">18</text>
+    <text x="130" y="330" text-anchor="middle" fill="#e1cfad" font-family="Arial,sans-serif" font-size="9" letter-spacing="3">A NEW PERSPECTIVE</text>
+    <path d="M6 120h3v68H6M251 160h4v60h-4" fill="#f2eee5"/>
+    <path d="M24 33c14-13 22-13 45-15" fill="none" stroke="#fff" stroke-opacity=".54" stroke-width="2"/>
+  </g>
+</svg>

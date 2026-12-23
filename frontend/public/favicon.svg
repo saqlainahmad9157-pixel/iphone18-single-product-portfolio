@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">iPhone 18 Concept Studio</title>
+  <rect x="3" y="3" width="58" height="58" rx="18" fill="#111214"/>
+  <rect x="4" y="4" width="56" height="56" rx="17" fill="none" stroke="#b89c70"/>
+  <text x="32" y="39" text-anchor="middle" fill="#d4c09c" font-family="Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="-2">18</text>
+</svg>

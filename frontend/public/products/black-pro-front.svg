@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 760" role="img" aria-labelledby="title desc">
+  <title id="title">Illustrative iPhone 18 Pro front view in Black</title>
+  <desc id="desc">Original illustrative artwork, not an official Apple product render or photograph.</desc>
+  <defs>
+    <linearGradient id="frame" x1="0" x2="1"><stop stop-color="#6d7178"/><stop offset=".18" stop-color="#34363a"/><stop offset=".72" stop-color="#34363a"/><stop offset="1" stop-color="#6d7178"/></linearGradient>
+    <linearGradient id="glass" x1=".12" x2=".88" y1="0" y2="1"><stop stop-color="#252d3a"/><stop offset=".45" stop-color="#080a0d"/><stop offset="1" stop-color="#4d5967"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6d7178" stop-opacity=".42"/><stop offset="1" stop-color="#6d7178" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g transform="translate(0 0) scale(1)">
+  <ellipse cx="210" cy="710" rx="150" ry="22" fill="#101113" opacity=".18"/>
+  <ellipse cx="210" cy="380" rx="210" ry="330" fill="url(#glow)" opacity=".48"/>
+  <g transform="translate(75 28)">
+    <rect width="270" height="620" rx="56" fill="url(#frame)" stroke="#6d7178" stroke-opacity=".7" stroke-width="3"/>
+    <rect x="10" y="10" width="250" height="600" rx="48" fill="#07080a"/>
+    <rect x="18" y="18" width="234" height="584" rx="41" fill="url(#glass)"/>
+    <rect x="91" y="30" width="88" height="27" rx="14" fill="#050608"/>
+    <circle cx="180" cy="43" r="4" fill="#27344a"/>
+    <path d="M25 100C70 54 167 36 238 70" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="3"/>
+    <text x="135" y="330" fill="#f4f1ea" text-anchor="middle" font-family="Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="-7">18</text>
+    <text x="135" y="362" fill="#6d7178" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="4">A NEW PERSPECTIVE</text>
+  </g>
+  </g>
+</svg>

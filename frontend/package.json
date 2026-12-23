@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "assets:generate": "node scripts/generate-phone-assets.js"
   },
   "dependencies": {
     "framer-motion": "15.0.3",
